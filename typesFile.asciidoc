@@ -1,0 +1,3 @@
+# Defining the DSL - The Types File
+
+The heart of a JsonOverlay parser
