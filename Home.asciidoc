@@ -4,7 +4,7 @@ This is a framework that's intended to make it easy to create Java parsers for J
 
 == link:overview/[Overview of JsonOverlay]
 
-== link:typesFile[Defining the DSL - The Types File]
+== link:Types_File[Defining the DSL - The Types File]
 
 
 
